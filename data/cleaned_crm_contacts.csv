@@ -1,0 +1,101 @@
+full_name,email,job_title,company,interest_area,engagement_type,location,last_interaction,seniority_level,role_category,industry,region
+Maria Johnson,maria.johnson95@research.org,Cloud Architect,Moderna,FAIR Data Principles,Workshop participant,"Cairo, Egypt",2024-07-11,Associate,Cloud / Infrastructure,Biotech,Africa
+Emily Adebayo,emily.adebayo78@gmail.com,AI Research Fellow,Pistoia Alliance,Generative AI,Unknown,"Cairo, Egypt",,Associate,Other,Consortium,Africa
+Carlos Omar,,Bioinformatics Analyst,Gsk,Regulatory Tech,Workshop participant,Singapore,,Associate,Bioinformatics,Pharma,Asia
+Nina Lopez,,Analytics Director,Nih Research,Ontology Design,Sponsorship lead,"Boston, USA",2024-01-17,Executive,Data & Analytics,Government Research,North America
+Maria Williams,,FAIR Data Specialist,Nih Research,NLP,Sponsorship lead,"S√£o Paulo, Brazil",2024-05-12,Associate,Data & Analytics,Government Research,Latin America
+Nina Singh,,Lab Automation Engineer,Genentech,Generative AI,Newsletter subscriber,"London, UK",,Associate,Other,Biotech,UK
+Chen Huang,chen.huang73@research.org,Life Sciences Consultant,Deepmind Health,Unknown,Unknown,"Berlin, Germany",,Associate,Other,AI Research,Europe
+Nina Omar,,Clinical Data Manager,Sanofi,Lab Automation,Unknown,"Boston, USA",2024-01-13,Manager,Data & Analytics,Pharma,North America
+Zainab Hassan,,Analytics Director,Wellcome Trust,RWD/RWE,Summit attendee,"São Paulo, Brazil",,Executive,Data & Analytics,Nonprofit,Latin America
+Carlos Lopez,carlos.lopez38@biotech.com,Research Software Engineer,Astrazeneca,Bioinformatics,Project contributor,"São Paulo, Brazil",,Associate,Other,Pharma,Latin America
+Hiroshi Mensah,hiroshi.mensah48@outlook.com,Analytics Director,Oxford Biolabs,Knowledge Graphs,Webinar attendee,"Boston, USA",2024-06-19,Executive,Data & Analytics,Biotech,North America
+Raj Kim,raj.kim11@biotech.com,AI Research Fellow,Moderna,Lab Automation,Unknown,"São Paulo, Brazil",,Associate,Other,Biotech,Latin America
+Zainab Huang,,Computational Biologist,Nih Research,Knowledge Graphs,Unknown,"Boston, USA",2024-04-17,Associate,Other,Government Research,North America
+Raj Zhang,raj.zhang30@outlook.com,Machine Learning Engineer,Pfizer,Generative AI,Workshop participant,"London, UK",,Associate,Machine Learning,Pharma,UK
+Adewale Huang,,Cloud Architect,Takeda,Regulatory Tech,Sponsorship lead,"Boston, USA",,Associate,Cloud / Infrastructure,Pharma,North America
+Jonas Mukherjee,jonas.mukherjee87@gmail.com,Computational Biologist,Oxford Biolabs,FAIR Data Principles,Sponsorship lead,"Zurich, Switzerland",,Associate,Other,Biotech,Europe
+Sara Omar,sara.omar60@outlook.com,Research Software Engineer,Genentech,FAIR Data Principles,Webinar attendee,"S√£o Paulo, Brazil",2024-09-10,Associate,Other,Biotech,Latin America
+Sara Chen,sara.chen63@biotech.com,Computational Biologist,Pfizer,Lab Automation,Working group member,"London, UK",,Associate,Other,Pharma,UK
+Nina Fernandez,,AI Ethics Researcher,Pfizer,Ontology Design,Webinar attendee,Singapore,,Associate,AI Ethics,Pharma,Asia
+Mei Okafor,mei.okafor8@gmail.com,Machine Learning Engineer,Qiagen,FAIR Data Principles,Sponsorship lead,"Toronto, Canada",,Associate,Machine Learning,Genomics,Other
+David Hassan,,Lab Automation Engineer,Roche,Unknown,Newsletter subscriber,"Zurich, Switzerland",,Associate,Other,Pharma,Europe
+Fatima Ali,fatima.ali41@gmail.com,Research Software Engineer,Qiagen,Ontology Design,Workshop participant,"Boston, USA",2024-09-16,Associate,Other,Genomics,North America
+Anika Kim,,FAIR Data Specialist,Wellcome Trust,RWD/RWE,Summit attendee,"Cairo, Egypt",,Associate,Data & Analytics,Nonprofit,Africa
+Fatima Lopez,fatima.lopez18@research.org,Bioinformatics Analyst,Genentech,Lab Automation,Summit attendee,"Tokyo, Japan",,Associate,Bioinformatics,Biotech,Asia
+Olu Adebayo,olu.adebayo63@research.org,Machine Learning Engineer,Pistoia Alliance,Bioinformatics,Webinar attendee,"London, UK",2024-06-14,Associate,Machine Learning,Consortium,UK
+Jonas Zhang,jonas.zhang91@biotech.com,Bioinformatics Analyst,Gsk,Lab Automation,Webinar attendee,Singapore,2024-09-14,Associate,Bioinformatics,Pharma,Asia
+Fatima Silva,fatima.silva6@research.org,Cloud Architect,Novartis,NLP,Working group member,"Cairo, Egypt",2024-03-17,Associate,Cloud / Infrastructure,Pharma,Africa
+Zainab Johnson,,Cloud Architect,Mit Csail,Lab Automation,Workshop participant,"Toronto, Canada",,Associate,Cloud / Infrastructure,Academia / AI Research,Other
+Anika Garcia,anika.garcia30@outlook.com,AI Ethics Researcher,Deepmind Health,NLP,Summit attendee,"Boston, USA",,Associate,AI Ethics,AI Research,North America
+Nina Khan,,FAIR Data Specialist,Illumina,Bioinformatics,Webinar attendee,"Boston, USA",,Associate,Data & Analytics,Genomics,North America
+Zainab Hassan,,Project Manager,Roche,Bioinformatics,Webinar attendee,"Toronto, Canada",,Manager,Project Management,Pharma,Other
+Hiroshi Silva,,Analytics Director,Oxford Biolabs,Unknown,Workshop participant,"Tokyo, Japan",,Executive,Data & Analytics,Biotech,Asia
+Liam Garcia,liam.garcia71@outlook.com,Head of R&D,Deepmind Health,Unknown,Project contributor,"Cairo, Egypt",2024-05-22,Executive,Other,AI Research,Africa
+Fatima Garcia,,Research Software Engineer,Wellcome Trust,Knowledge Graphs,Sponsorship lead,"São Paulo, Brazil",,Associate,Other,Nonprofit,Latin America
+Mei Hassan,mei.hassan43@gmail.com,Senior Product Manager,Sanofi,Generative AI,Project contributor,"London, UK",2024-01-17,Senior,Other,Pharma,UK
+Jonas Chen,,Life Sciences Consultant,Deepmind Health,Generative AI,Project contributor,"S√£o Paulo, Brazil",2024-01-13,Associate,Other,AI Research,Latin America
+Mei Ali,mei.ali7@outlook.com,Research Software Engineer,Moderna,Knowledge Graphs,Newsletter subscriber,"Lagos, Nigeria",2024-09-23,Associate,Other,Biotech,Africa
+Adewale Ali,,RWD Specialist,Takeda,Unknown,Sponsorship lead,"Tokyo, Japan",2024-08-12,Associate,Other,Pharma,Asia
+Olu Khan,olu.khan41@gmail.com,Genomics Researcher,Sanofi,Regulatory Tech,Project contributor,"Zurich, Switzerland",,Associate,Bioinformatics,Pharma,Europe
+Jonas Chen,,Computational Biologist,Illumina,AI in Drug Discovery,Working group member,"Lagos, Nigeria",,Associate,Other,Genomics,Africa
+Zainab Zhang,,Cloud Architect,Mit Csail,Regulatory Tech,Unknown,"London, UK",,Associate,Cloud / Infrastructure,Academia / AI Research,UK
+Sara Ali,,Project Manager,Illumina,Unknown,Webinar attendee,"Boston, USA",2024-07-14,Manager,Project Management,Genomics,North America
+Olu Williams,,Regulatory Affairs Lead,Oxford Biolabs,Regulatory Tech,Summit attendee,"Toronto, Canada",,Lead,Regulatory,Biotech,Other
+Nina Mukherjee,nina.mukherjee45@outlook.com,Data Scientist,Astrazeneca,Generative AI,Sponsorship lead,"London, UK",,Associate,Data & Analytics,Pharma,UK
+Maria Patel,,Clinical Data Manager,Biontech,Ontology Design,Workshop participant,"Berlin, Germany",,Manager,Data & Analytics,Biotech,Europe
+Raj Williams,raj.williams51@outlook.com,Project Manager,Sanofi,FAIR Data Principles,Summit attendee,"S√£o Paulo, Brazil",,Manager,Project Management,Pharma,Latin America
+Zainab Silva,zainab.silva9@research.org,Head of R&D,Takeda,FAIR Data Principles,Working group member,Singapore,,Executive,Other,Pharma,Asia
+Mei Omar,,Head of R&D,Illumina,Bioinformatics,Newsletter subscriber,"Zurich, Switzerland",,Executive,Other,Genomics,Europe
+Raj Hassan,,Senior Data Scientist,Takeda,NLP,Project contributor,"Lagos, Nigeria",,Senior,Data & Analytics,Pharma,Africa
+Tariq Omar,tariq.omar72@gmail.com,Machine Learning Engineer,Sanofi,Regulatory Tech,Unknown,"São Paulo, Brazil",,Associate,Machine Learning,Pharma,Latin America
+Jonas Johnson,jonas.johnson12@research.org,Computational Biologist,Sanofi,Bioinformatics,Newsletter subscriber,"Lagos, Nigeria",,Associate,Other,Pharma,Africa
+Nina Khan,,Senior Product Manager,Mit Csail,Generative AI,Workshop participant,"Zurich, Switzerland",,Senior,Other,Academia / AI Research,Europe
+Sara Huang,,Project Manager,Bayer,Ontology Design,Summit attendee,"Boston, USA",2024-04-19,Manager,Project Management,Unknown,North America
+Fatima Johnson,,Data Scientist,Pfizer,RWD/RWE,Summit attendee,"Berlin, Germany",,Associate,Data & Analytics,Pharma,Europe
+Adewale Fernandez,adewale.fernandez57@research.org,Data Scientist,Mit Csail,Knowledge Graphs,Workshop participant,"Boston, USA",,Associate,Data & Analytics,Academia / AI Research,North America
+David Mensah,david.mensah20@research.org,Cloud Architect,Novartis,RWD/RWE,Working group member,"Cairo, Egypt",,Associate,Cloud / Infrastructure,Pharma,Africa
+Fatima Patel,fatima.patel55@research.org,Analytics Director,Novartis,Generative AI,Sponsorship lead,"Tokyo, Japan",,Executive,Data & Analytics,Pharma,Asia
+Chen Okafor,,Analytics Director,Takeda,Bioinformatics,Webinar attendee,"Zurich, Switzerland",,Executive,Data & Analytics,Pharma,Europe
+Chen Singh,,Bioinformatics Analyst,Genentech,Generative AI,Project contributor,"Tokyo, Japan",,Associate,Bioinformatics,Biotech,Asia
+Tariq Patel,tariq.patel37@biotech.com,Research Software Engineer,Stanford Medicine,Regulatory Tech,Summit attendee,"São Paulo, Brazil",,Associate,Other,Academia / Research,Latin America
+David Chen,,Senior Data Scientist,Gsk,Generative AI,Webinar attendee,"S√£o Paulo, Brazil",2024-05-28,Senior,Data & Analytics,Pharma,Latin America
+Adewale Adebayo,,FAIR Data Specialist,Illumina,Regulatory Tech,Unknown,"Boston, USA",,Associate,Data & Analytics,Genomics,North America
+Maria Okafor,,Senior Product Manager,Deepmind Health,RWD/RWE,Webinar attendee,"Lagos, Nigeria",2024-02-20,Senior,Other,AI Research,Africa
+Liam Adebayo,,Data Scientist,Roche,RWD/RWE,Newsletter subscriber,"Cairo, Egypt",,Associate,Data & Analytics,Pharma,Africa
+Nina Mensah,,Bioinformatics Analyst,Astrazeneca,Unknown,Sponsorship lead,"Berlin, Germany",,Associate,Bioinformatics,Pharma,Europe
+Chen Singh,chen.singh15@biotech.com,Genomics Researcher,Takeda,Bioinformatics,Summit attendee,"Toronto, Canada",,Associate,Bioinformatics,Pharma,Other
+Kwame Williams,kwame.williams25@outlook.com,Lab Automation Engineer,Pistoia Alliance,NLP,Summit attendee,"London, UK",,Associate,Other,Consortium,UK
+Adewale Mensah,,Regulatory Affairs Lead,Genentech,RWD/RWE,Working group member,"Lagos, Nigeria",,Lead,Regulatory,Biotech,Africa
+Liam Singh,,Life Sciences Consultant,Deepmind Health,Regulatory Tech,Project contributor,"Lagos, Nigeria",,Associate,Other,AI Research,Africa
+Maria Ali,maria.ali13@biotech.com,Genomics Researcher,Pistoia Alliance,Unknown,Project contributor,"Boston, USA",,Associate,Bioinformatics,Consortium,North America
+Liam Kim,,Life Sciences Consultant,Genentech,AI in Drug Discovery,Workshop participant,"Zurich, Switzerland",,Associate,Other,Biotech,Europe
+Maria Lopez,,Senior Data Scientist,Pfizer,NLP,Webinar attendee,"Tokyo, Japan",2024-06-21,Senior,Data & Analytics,Pharma,Asia
+Mei Chen,mei.chen73@outlook.com,FAIR Data Specialist,Gsk,Ontology Design,Working group member,"Cairo, Egypt",2024-04-25,Associate,Data & Analytics,Pharma,Africa
+Jonas Omar,jonas.omar59@research.org,Research Software Engineer,Stanford Medicine,Unknown,Project contributor,"Boston, USA",,Associate,Other,Academia / Research,North America
+Zainab Omar,zainab.omar59@research.org,Computational Biologist,Takeda,FAIR Data Principles,Sponsorship lead,"Toronto, Canada",,Associate,Other,Pharma,Other
+Aisha Williams,aisha.williams36@gmail.com,Analytics Director,Takeda,Bioinformatics,Sponsorship lead,"Cairo, Egypt",,Executive,Data & Analytics,Pharma,Africa
+Olu Mensah,olu.mensah81@gmail.com,Senior Product Manager,Wellcome Trust,AI in Drug Discovery,Newsletter subscriber,"Berlin, Germany",,Senior,Other,Nonprofit,Europe
+Sara Huang,,FAIR Data Specialist,Mit Csail,Knowledge Graphs,Summit attendee,Singapore,2024-02-24,Associate,Data & Analytics,Academia / AI Research,Asia
+Liam Zhang,,Senior Data Scientist,Mit Csail,RWD/RWE,Workshop participant,"Lagos, Nigeria",,Senior,Data & Analytics,Academia / AI Research,Africa
+Anika Lopez,,Senior Data Scientist,Qiagen,RWD/RWE,Newsletter subscriber,"Cairo, Egypt",,Senior,Data & Analytics,Genomics,Africa
+Fatima Chen,fatima.chen15@outlook.com,Data Scientist,Stanford Medicine,Knowledge Graphs,Workshop participant,"Boston, USA",,Associate,Data & Analytics,Academia / Research,North America
+Anika Zhang,,Bioinformatics Analyst,Takeda,Ontology Design,Working group member,"Tokyo, Japan",,Associate,Bioinformatics,Pharma,Asia
+Emily Silva,,Data Scientist,Deepmind Health,Bioinformatics,Sponsorship lead,"Boston, USA",,Associate,Data & Analytics,AI Research,North America
+Tariq Johnson,tariq.johnson7@research.org,Genomics Researcher,Illumina,Generative AI,Workshop participant,"São Paulo, Brazil",2024-04-28,Associate,Bioinformatics,Genomics,Latin America
+Carlos Mensah,,Genomics Researcher,Moderna,RWD/RWE,Summit attendee,"Berlin, Germany",,Associate,Bioinformatics,Biotech,Europe
+Emily Patel,emily.patel42@gmail.com,Lab Automation Engineer,Pfizer,Lab Automation,Working group member,"São Paulo, Brazil",,Associate,Other,Pharma,Latin America
+Mei Patel,mei.patel14@biotech.com,Analytics Director,Pfizer,Unknown,Summit attendee,"Lagos, Nigeria",,Executive,Data & Analytics,Pharma,Africa
+Zainab Lopez,zainab.lopez63@biotech.com,Machine Learning Engineer,Oxford Biolabs,Ontology Design,Project contributor,"Boston, USA",,Associate,Machine Learning,Biotech,North America
+Nina Khan,,RWD Specialist,Qiagen,Regulatory Tech,Workshop participant,"Boston, USA",2024-09-16,Associate,Other,Genomics,North America
+Zainab Khan,,Bioinformatics Analyst,Oxford Biolabs,Regulatory Tech,Newsletter subscriber,"S√£o Paulo, Brazil",,Associate,Bioinformatics,Biotech,Latin America
+Chen Kim,,Bioinformatics Analyst,Nih Research,Lab Automation,Webinar attendee,"Cairo, Egypt",2024-09-27,Associate,Bioinformatics,Government Research,Africa
+Zainab Silva,zainab.silva86@biotech.com,Senior Product Manager,Qiagen,Bioinformatics,Newsletter subscriber,"Boston, USA",,Senior,Other,Genomics,North America
+Emily Lopez,emily.lopez45@research.org,Lab Automation Engineer,Illumina,Generative AI,Working group member,"São Paulo, Brazil",,Associate,Other,Genomics,Latin America
+Olu Johnson,,Regulatory Affairs Lead,Nih Research,AI in Drug Discovery,Project contributor,"Berlin, Germany",,Lead,Regulatory,Government Research,Europe
+Aisha Kim,,Head of R&D,Wellcome Trust,NLP,Project contributor,Singapore,2024-05-20,Executive,Other,Nonprofit,Asia
+David Mensah,david.mensah21@gmail.com,Lab Automation Engineer,Wellcome Trust,Unknown,Working group member,"Lagos, Nigeria",,Associate,Other,Nonprofit,Africa
+Maria Silva,,Project Manager,Takeda,RWD/RWE,Summit attendee,"London, UK",2024-04-22,Manager,Project Management,Pharma,UK
+Hiroshi Garcia,,Senior Product Manager,Oxford Biolabs,FAIR Data Principles,Webinar attendee,"Lagos, Nigeria",,Senior,Other,Biotech,Africa
+Emily Adebayo,emily.adebayo72@research.org,Computational Biologist,Pfizer,Regulatory Tech,Webinar attendee,"Lagos, Nigeria",,Associate,Other,Pharma,Africa
+Liam Chen,,Senior Data Scientist,Oxford Biolabs,Lab Automation,Unknown,Singapore,,Senior,Data & Analytics,Biotech,Asia
